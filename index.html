@@ -1,267 +1,232 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Cristian Quiñones - Full Stack Web Developer Portfolio. View my projects, skills, and contact information.">
-  <meta name="keywords" content="Cristian Quiñones, Portfolio, Full Stack Web Developer, Web Scraper, Projects, Skills">
-  <meta name="author" content="Cristian Quiñones">
-  <title>Cristian Quiñones - Portfolio</title>
-  <link rel="shortcut icon" href="signature.png" type="image/png">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="style.css">
-  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://kit.fontawesome.com/7a300e81b2.js" crossorigin="anonymous"></script>
+  <title>Portfolio</title>
 </head>
 
 <body>
-  <header class="fixed-top" data-aos="fade-down">
-    <nav class="navbar navbar-expand-lg">
-      <div class="container">
-        <a class="navbar-brand" href="#home">
-
-          <img src="./assets/signature.png" alt="signature" width="150">
-        </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-          <i class="fa-solid fa-bars"></i>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarSupportedContent">
-          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-            <li class="nav-item">
-              <a class="nav-link nav-hover" href="#home">Home</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link nav-hover" href="#about">About</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link nav-hover" href="#education">Education</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link nav-hover" href="#skills">Skills</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link nav-hover" href="#projects">Projects</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link nav-hover" href="#contact">Contact</a>
-            </li>
-          </ul>
+  <!-- ---------------navbar----------------- -->
+  <nav class="nav">
+    <h1><i class="fas fa-user-tie"></i>Portfolio</h1>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <!-- ----------------home---------------------- -->
+  <div class="home" id="home">
+    <div class="text">
+      <p>Hi, I am</p>
+      <h1 id="first_name">Cristian <span id="last_name">Quiñones</span></h1>
+      <p>A Web and Software Engineer</p>
+    </div>
+  </div>
+  <!-- ---------------about------------------ -->
+  <div class="about" id="about">
+    <h1 class="sub-head">About me</h1>
+    <div class="profile">
+      <div class="image">
+        <img src="/assets/mypic.jpg" alt="" id="" />
+      </div>
+      <div class="info">
+        <h2>I am <span><br>Cristian Quiñones</span><br>A Web and Software Engineer</h2>
+        <p>
+          I am a Web and Software Engineer based in the Philippines and I help local businesses get more customers online through simple, modern websites.
+        </p>
+        <a target="on_blank" href="/assets/cristian_quinones_resume_2026.docx" download="Cristian's Resume"><button><i class="far fa-file"></i> Download Resume</button></a>
+      </div>
+    </div>
+  </div>
+  <!-- ---------------skills----------------- -->
+  <div class="skills" id="skills">
+    <h1 class="sub-head">My Skills</h1>
+    <table class="table">
+      <tr>
+        <td>
+          <div class="cell">
+            <div class="icon">
+              <i class="fab fa-laravel"></i>
+            </div><br>
+            <div class="label">Laravel</div>
+        </td>
+        <td>
+          <div class="cell">
+            <div class="icon">
+              <i class="fab fa-python"></i>
+            </div><br>
+            <div class="label">Python</div>
+          </div>
+        </td>
+        <td>
+          <div class="cell">
+            <div class="icon">
+              <i class="fab fa-js-square"></i>
+            </div><br>
+            <div class="label">JS</div>
+          </div>
+        </td>
+        <td>
+          <div class="cell">
+            <div class="icon">
+              <i class="fab fa-wordpress"></i>
+            </div><br>
+            <div class="label">Wordpress</div>
+          </div>
+        </td>
+      </tr>
+        
+      </tr>
+      <tr id="tr2">
+        <td>
+          <div class="cell">
+            <div class="icon">
+              <i class="fas fa-database"></i>
+            </div><br>
+            <div class="label">SQL</div>
+          </div>
+        </td>
+        <td>
+          <div class="cell">
+            <div class="icon">
+              <i class="fab fa-html5"></i>
+            </div><br>
+            <div class="label">HTML</div>
+          </div>
+        </td>
+        <td>
+          <div class="cell">
+            <div class="icon">
+              <i class="fab fa-css3-alt"></i>
+            </div><br>
+            <div class="label">CSS</div>
+          </div>
+        </td>
+        
+      </tr>
+    </table>
+  </div>
+  <!-- ---------------projects--------------- -->
+  <div class="projects" id="projects">
+    <h1 class="sub-head">My Projects</h1>
+    <div class="project">
+      <div class="card">
+        <div class="pro-image">
+          <img src="/assets/merakitechlabs.PNG" alt="">
+        </div>
+        <div class="pro-info">
+          <a target="on_blank" href="https://github.com/codesmith445/merakitechlabs.com">Merakitechlabs</a>
+          <p>"full-stack technology blog platform featuring programming tutorials and project-based content with dynamic post management, email subscription functionality, and responsive frontend layouts."</p>
         </div>
       </div>
-    </nav>
-  </header>
-  <main>
-    <section id="home">
-      <div class="container row flex-wrap-reverse">
-        <div class="col-md-8 d-flex flex-column justify-content-center" data-aos="fade-right">
-          <h1 class="display-5 fw-bold mb-3">👋 Hello I am Cristian Quiñones </h1>
-          <p class="px-2 flex">I am a <span id="typed-text"></span></p>
-          <div class="d-flex gap-3 fs-3 px-2">
-            <A href="https://www.linkedin.com/in/cristian-qui%C3%B1ones-8a3155231/" target="_blank" class="list-group-item"><i class="fa-brands fa-linkedin"></i></a>
-            <A href="#" class="list-group-item"><i class="fa-brands fa-instagram"></i></a>
-
-            <a href="https://web.facebook.com/merakitechlabs/" target="_blank" class="list-group-item"><i class="fa-brands fa-facebook"></i></a>
-            <a href="#" class="list-group-item"><i class="fa-brands fa-twitter"></i></a>
-          </div>
+      <div class="card">
+        <div class="pro-image">
+          <img src="/assets/jobstreet.PNG" alt="">
         </div>
-        <div class="col-md-4 text-center" data-aos="fade-left">
-          <img src="./assets/mypic.jpg " class="img-fluid border rounded-circle" alt="Cristian Quiñones profile" loading="lazy" width="300">
+        <div class="pro-info">
+          <a target="on_blank" href="https://github.com/codesmith445/jobstreet_scraper">jobstreet.com Job Listings Web Scraper</a>
+          <p>"A web scraper built with **Python**, **Scrapy**, and **Playwright** to extract job listings from JobStreet Philippines."</p>
         </div>
       </div>
-      <button class="btn btn-dark" id="scrollBtn">
-        <i class="fa-solid fa-arrow-up"></i>
-      </button>
-    </section>
-    <section id="about">
-      <div class="container py-5 mb-5">
-
-        <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3" data-aos="fade-up">About Me</h1>
-         <p class="fs-5" data-aos="fade-up">Hi, I’m Cristian Quinones — a passionate full-stack developer, Python programmer, and web scraping enthusiast from the Philippines. I enjoy building modern web applications, automation tools, and data-driven solutions that solve real-world problems.
-            My experience includes developing dynamic websites and systems using technologies such as PHP, Laravel, Python, JavaScript, MySQL, Bootstrap, and REST APIs. Alongside web development, I also work on Python-based automation and web scraping projects using tools like Scrapy and BeautifulSoup to collect, process, and analyze online data efficiently.
-            . Fluent in English and Tagalog, I am ready to bring my
-            expertise to a collaborative and innovative work environment.
-            Thank you for visiting my website. Feel free to contact me or connect with me on social media.
-         </p>
-        <div class="d-flex gap-2" data-aos="fade-up">
-          <a href="./assets/Cristian_Quinones_Resume_Revamped.docx" class="list-group-item"><button type="button" class="btn btn-dark">My Resume</button>
-            <a href="#contact" class="btn btn-outline-secondary ">Contact Me</a>
+      <div class="card">
+        <div class="pro-image">
+          <img src="/assets/evirtual.PNG" alt="">
         </div>
-
-      </div>
-    </section>
-    <section id="education">
-      <div class="container py-5" id="featured-3">
-        <h2 class="pb-2 border-bottom border-dark" data-aos="fade-up">Education</h2>
-        <div class="row g-4 py-5 row-cols-1 row-cols-lg-3">
-
-          <div class="col p-3">
-            <div class="education p-3 rounded" data-aos="flip-right">
-
-              <i class="fa-solid fa-graduation-cap fs-2 mb-4"></i>
-
-              <h3 class="fs-3">Associate Computer Technology(2014-2016)</h3>
-              <p class="fs-5">COLLEGE OF TECHNOLOGICAL SCIENCE</p>
-              <!-- <p>Passed the examination in 2024.</p> -->
-            </div>
-
-          </div>
-
+        <div class="pro-info">
+          <a target="on_blank" href="https://github.com/codesmith445/evirtualassistants_job_scraper">eVirtualAssistants Jobs API Scraper</a>
+          <p>"A Scrapy-powered API scraper that collects remote job listings from the eVirtualAssistants platform using their public job API endpoint."
+          </p>
         </div>
       </div>
-    </section>
-    <section id="skills" class="py-5">
-      <h2 class="text-center mb-5" data-aos="fade-up">My Skills</h2>
-      <div class="container-fluid d-flex flex-wrap gap-3 align-items-center justify-content-center display-5">
-        <i class="fa-brands fa-python" data-aos="zoom-in"></i>
-        <i class="fa-brands fa-php" data-aos="zoom-in"></i>
-        <i class="fa-brands fa-laravel" data-aos="zoom-in"></i>
-        <i class="fa-brands fa-html5" data-aos="zoom-in"></i>
-        <i class="fa-brands fa-css3" data-aos="zoom-in"></i>
-        <i class="fa-brands fa-js" data-aos="zoom-in"></i>
-        <i class="fa-brands fa-bootstrap" data-aos="zoom-in"></i>
-      </div>
-    </section>
-    <section id="projects" class="py-5 my-5">
-      <h2 class="text-center" data-aos="fade-up">My Projects</h2>
-      <div class="container">
-
-        <div class="row">
-          <div class="col-lg-4 col-md-6">
-            <div class="card" data-aos="fade-up" data-aos-anchor-placement="center-bottom">
-              <img src="./assets/merakitechlabs.PNG" alt="project" class="card-img-top">
-              <div class="card-body">
-                <h5 class="card-title">P1. merakitechlabs.com</h5>
-                <p class="card-text">"full-stack technology blog platform featuring programming tutorials and project-based content with dynamic post management, email subscription functionality, and responsive frontend layouts."</p>
-                <div class="d-flex gap-3 fs-4">
-                  <a href="https://github.com/codesmith445/merakitechlabs.com" target="_blank" class="list-group-item"><i class="fa-brands fa-github"></i></a>
-                </div>
-              </div>
-            </div>
+    </div>
+    <div class="more">
+      Do check my other projects on my <a href="#socials">Socials</a> mentioned below.
+    </div>
+  </div>
+  <!-- ---------------footer------------------ -->
+  <div class="contact" id="contact">
+    <h1 class="sub-head">Contact Me</h1>
+    <div class="content">
+      <div class="details">
+        <div class="intro">
+          <span>Get in Touch</span>
+          <p>I am available for Freelancing or Internships</p>
+        </div>
+        <div class="basics">
+          <i class="fas fa-user"></i>
+          <div class="basic" id="name">
+            <span>Name</span>
+            <p>Cristian Quiñones</p>
           </div>
-          <div class="col-lg-4 col-md-6">
-            <div class="card" data-aos="fade-up" data-aos-anchor-placement="center-bottom">
-              <img src="./assets/jobstreet.PNG" alt="project" class="card-img-top">
-              <div class="card-body">
-
-                <h5 class="card-title">P2. jobstreet.com Job Listings Web Scraper </h5>
-                <p class="card-text">"A web scraper built with **Python**, **Scrapy**, and **Playwright** to extract job listings from JobStreet Philippines."</p>
-                <div class="d-flex gap-3 fs-4">
-                  <a href="https://github.com/codesmith445/jobstreet-job-scraper" target="_blank" class="list-group-item"><i class="fa-brands fa-github"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-6">
-            <div class="card" data-aos="fade-up" data-aos-anchor-placement="center-bottom">
-              <img src="./assets/evirtual.PNG" alt="project" class="card-img-top">
-              <div class="card-body">
-                <h5 class="card-title">P2. eVirtualAssistants Jobs API Scraper</h5>
-                <p class="card-text">"A Scrapy-powered API scraper that collects remote job listings from the eVirtualAssistants platform using their public job API endpoint."</p>
-                <div class="d-flex gap-3 fs-4">
-                  <a href="https://github.com/codesmith445/evirtualassistants_job_scraper" target="_blank" class="list-group-item"><i class="fa-brands fa-github"></i></a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-6">
-            <div class="card" data-aos="fade-up" data-aos-anchor-placement="center-bottom">
-              <img src="./assets/stock_portfolio_tracker_img.PNG" alt="project" class="card-img-top">
-              <div class="card-body">
-                <h5 class="card-title">P3. Stock Portfolio Tracker</h5>
-                <p class="card-text">"An interactive Stock Portfolio Tracker built with Python and Streamlit that allows users to simulate investment decisions and instantly evaluate their portfolio value."</p>
-                <div class="d-flex gap-3 fs-4">
-                  <a href="https://github.com/codesmith445/CodeAlpha_StockPortfolioTracker_Task-2/tree/master" target="_blank" class="list-group-item"> <i class="fa-brands fa-github"></i></a>
-                </div>
-
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-6">
-            <div class="card" data-aos="fade-up" data-aos-anchor-placement="center-bottom">
-              <img src="./assets/loadmore.PNG" alt="project" class="card-img-top">
-              <div class="card-body">
-                <h5 class="card-title">P4. Laravel “Load More” AJAX Pagination Component</h5>
-                <p class="card-text">"A reusable Laravel component that adds a “Load More” AJAX-powered pagination UI based on a paginator instance."</p>
-                <div class="d-flex gap-3 fs-4">
-                  <a href="https://github.com/codesmith445/loadmore" target="_blank" class="list-group-item"></a><i class="fa-brands fa-github"></i>
-                </div>
-
-              </div>
-            </div>
+        </div>
+        <div class="basics">
+          <i class="fas fa-map-marker-alt"></i>
+          <div class="basic">
+            <span>Address</span>
+            <p>Labangon, Cebu City, Philippines</p>
           </div>
         </div>
       </div>
-
-    </section>
-    <section id="contact" data-aos="fade-up">
-      <div class="container">
-        <div class="row my-5 py-5">
-          <div class="col-md-6 d-flex flex-column align-items-start justify-content-center">
-            <h1 class="display-5 fw-bold mb-3">Contact Me</h1>
-            <p class="fs-5">Prefer email? Reach out to me at <i class="fa-solid envelope"></i> <a href="mailto:cristian.bottomline@gmail.com" target="_blank">cristian.bottomline@gmail.com</a></p>
-            <p class="fs-5"><i class="fa-solid fa-phone"></i>+63 945 550 6429</p>
+      <div class="form">
+        <form action="/index.html#contact">
+          <span>Message me</span>
+          <div class="sender">
+            <input type="text" placeholder="Name" required>
+            <input type="email" placeholder="Email" required>
           </div>
-          <div class="col-md-6">
-            <p class="fs-5">Send me a message</p>
-            <form action=other_page.php method=POST/GET>
-              <div class="form-floating mb-3">
-                <input type="text" class="form-control" name="name" id="name" placeholder="Your name">
-                <label for="name">Your Name</label>
-              </div>
-
-              <div class="form-floating mb-3">
-
-                <input type="email" class="form-control" name="email" id="email" placeholder="name@example.com">
-                <label for="email">Your Email</label>
-              </div>
-
-              <div class="form-floating mb-3">
-                <textarea name="message" id="message" class="form-control" placeholder="Hello Ankit"></textarea>
-                <label for="message">Your message</label>
-                <label for="message">Your message</label>
-              </div>
-
-              <button class="w-100 btn btn-lg btn-success" type="submit">Send <i class="fa-solid fa-paper-plane"></i></button>
-
-            </form>
-          </div>
-        </div>
+          <input type="text" placeholder="Subject" required>
+          <textarea cols="30" rows="10" placeholder="Message" required></textarea>
+          <button><i class="far fa-paper-plane"></i> Send</button>
+        </form>
       </div>
-    </section>
-  </main>
-  <footer class="text-center">
-    <p class="fs-5">Made With <i class="fa-solid text-danger fa-heart"></i> By Cristian Quiñones</p>
-  </footer>
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous">
-  </script>
-  <script src="https://cdn.jsdelivr.net/npm/typeit/dist/typeit.min.js"></script>
-
-  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    </div>
+    <div class="socials" id="socials">
+      <span id="label">Socials : </span>
+      <ul>
+        <li class="social">
+          <a target="on_blank" href="https://www.linkedin.com/in/cristian-qui%C3%B1ones-8a3155231/"><i class="fab fa-linkedin-in"></i><span>Cristian Quiñones</span></a>
+        </li>
+        <li class="social">
+          <a target="on_blank" href="https://github.com/codesmith445"><i class="fab fa-github"></i><span>Cristian Quiñones</span></a>
+        </li>
+        <li class="social">
+          <a target="on_blank" href="mailto:harshsunwani11@gmail.com"><i class="far fa-envelope"></i><span>cristian.bottomline@gmail.com</span></a>
+        </li>
+        
+      </ul>
+    </div>
+    <div class="footer">
+      <p>Created By <span>Cristian Quiñones</span> | <i class="far fa-copyright"></i> 2026 All rights reserved.</p>
+    </div>
+  </div>
   <script>
-    AOS.init();
+    const color_swap = (class1, class2) => {
+      let whitefirst = true;
+      setInterval(() => {
+        if (whitefirst) {
+          class1.style.color = "rgb(254, 215, 3)";
+          class2.style.color = "rgb(255,255,255)";
+        } else {
+          class1.style.color = "rgb(255,255,255)";
+          class2.style.color = "rgb(254, 215, 3)";
+        }
+        whitefirst = !whitefirst;
+      }, 1000);
+    };
+    // ---------home----------
+    let first_name = document.getElementById("first_name");
+    let last_name = document.getElementById("last_name");
+    let social = document.getElementsByClassName('social');
+    window.addEventListener("load", color_swap(first_name, last_name));
   </script>
-  <script>
-    document.addEventListener("DOMContentLoaded", function() {
-      new TypeIt("#typed-text", {
-          speed: 200,
-          waitUntilVisible: true,
-          loop: true
-        })
-        .type("web developer.")
-        .pause(200)
-        .delete(14)
-        .type("Web Scraper.")
-        .delete(10)
-        .pause(200)
-        .delete(10)
-        .type("Python Developer.") 
-        .go(); 
-    });
-  </script>
-  <script src="script.js"></script>
-  <script src="other_page.php"></script>
 </body>
 
 </html>
